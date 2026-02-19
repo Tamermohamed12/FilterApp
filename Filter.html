@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FilterApp</title>
+    <link rel="icon" href="./leaf.gif" type="image/gif">
+    <link rel="stylesheet" href="./filter.css">
+</head>
+<body>
+    <div class="text">
+        <h1>Filter App</h1>
+      <p>Choose the photo you want to filter and download it </p>
+  </div>
+
+    <div class="container">
+
+        <div class="img">
+            <div id="imgbox" class="img-bbox">
+                <img id="imgg">
+            </div>
+            <div class="img-text">
+                <label for="upload">Upload</label>
+                <input type="file" id="upload">
+            </div>
+        </div>
+
+        <div class="filter">
+            <ul>
+                <li>
+                    <label for="saturate">saturate</label>
+                    <input class="iinp" type="range" id="saturate"  min="0" max="200" value="100"/> 
+                </li>
+
+                <li>
+                    <label for="contrast">contrast</label>
+                    <input class="iinp"  type="range" id="contrast" max="200" min="0" value="100"/> 
+                </li>
+
+                <li>
+                    <label for="brightness">brightness</label>
+                    <input class="iinp"  type="range"id="brightness" max="200" min="0" value="100"/> 
+                </li>
+
+                <li>
+                    <label for="sepia">sepia</label>
+                    <input class="iinp"  type="range" id="sepia" max="200" min="0" value="0"/> 
+                </li>
+
+                <li>
+                    <label for="grayscale">grayscale</label>
+                    <input  class="iinp" type="range" id="grayscale" step="0.1" max="1" min="0" value="0"> 
+                </li>
+
+                <li>
+                    <label for="blurs">blur</label>
+                    <input class="iinp"  type="range" id="blurs"  step="0.1" max="10" min="0" value="1"> 
+                </li>
+
+                <li>
+                    <label for="hue-rotate">hue-rotate</label>
+                    <input class="iinp"  type="range" id="hue-rotate" max="350" min="0" value="0"> 
+                </li>
+
+                <li class="doninfo">
+                    <a id="download" download="image">Download</a>
+                    <span onclick="restvalue()">Rest</span>
+                </li>
+            </ul>
+
+        </div>
+       </div>
+
+
+
+
+    </div>
+</body>
+<script src="./filter.js"></script>
+</html>
